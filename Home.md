@@ -8,4 +8,4 @@ Screenshots
 
 ![Settings Dialog(ja)](wiki/screenshots/Screenshot_SettingsDialog.ja.png)
 
-![Main Window Movie(ja)](wiki/screenshots/PowerLogReader.mp4)
+![Main Window Movie(ja)](wiki/screenshots/PowerLogReader.gif)
